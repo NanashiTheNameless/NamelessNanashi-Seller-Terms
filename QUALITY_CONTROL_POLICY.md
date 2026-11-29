@@ -1,41 +1,40 @@
 # Quality Control and Testing Policy
 
-**Effective date:** November 24, 2026
+**Effective date:** November 28, 2026
 
-This policy explains how **NamelessNanashi** inspects and tests items before they ship. Please read it alongside our [Terms of Service](TERMS_OF_SERVICE.md) and [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md). Those policies, any written agreement we both accept, and your rights under applicable law control warranties, returns, and refunds; this policy does not limit them.
+This policy describes how **NamelessNanashi** checks items before shipping. The [Terms of Service](TERMS_OF_SERVICE.md), [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md), and applicable legal rights govern warranties and remedies.
 
 ## 1. Hubs and Electronics
 
 Before a hub ships, we:
 
-- **Erase the board's flash memory** so nothing from manufacturing or earlier use remains.
-- **Flash the firmware**, verify it against its checksum, and confirm the hub boots and responds.
-- **Test Wi-Fi:** confirm the hub broadcasts its `OpenShock-` setup access point in a fresh Wi-Fi scan.
-- **Test RF:** have the hub send sound, vibrate, and stop commands, and confirm each one is received by a separate RF receiver.
-- **Factory reset the hub** after testing, so it arrives with no saved settings and is ready for first-time setup.
+- **Erase its flash memory** and install firmware whose download has been verified against its published checksum.
+- **Test Wi-Fi:** confirm the hub's exact `OpenShock-` access point appears in a fresh scan.
+- **Test RF:** send Beep, Vibrate, and Stop commands and confirm their IDs, channel, and modes using a separate RF receiver.
+- **Factory-reset the hub after testing**, confirm the reset is acknowledged, and check that it responds after restarting. It arrives with saved settings cleared.
 
-Testing is done with our open-source [OpenShock AutoFlasher](https://github.com/NanashiTheNameless/OpenShock-AutoFlasher). A hub that fails any test is repaired and retested until it passes all of them; a hub that cannot be repaired does not ship.
+These checks use our open-source [OpenShock AutoFlasher](https://github.com/NanashiTheNameless/OpenShock-AutoFlasher). A hub that fails is repaired and retested; one that cannot pass does not ship.
 
 ## 2. Printed Parts
 
-3D-printed cases and parts are inspected for print defects and fit before they are assembled or packed.
+Printed cases and parts are inspected for defects and fit before assembly or packing.
 
-## 3. Final Packing Inspection
+## 3. Packing
 
-Each order is checked against what was ordered before it is sealed and shipped.
+Each order is checked against the ordered items and quantities before sealing and shipping.
 
 ## 4. QC Passed Sticker
 
-Every unit that passes quality control is marked with a holographic **QC Passed** sticker. If your unit arrived without one, please contact us.
+Passing units receive a holographic **QC Passed** sticker. Contact us if your unit arrives without one.
 
-## 5. What Testing Does and Does Not Cover
+## 5. Testing and Warranty
 
-Testing confirms an item worked when it left us. It cannot account for damage in transit, your network or power setup, third-party software or services such as OpenShock, or use that does not follow the instructions. Passing our tests is not a warranty; the [Limited Hardware Warranty](REFUND_AND_RETURN_POLICY.md) and applicable law cover problems after delivery.
+Testing checks operation at the time of testing. Warranty coverage, shipping damage, returns, and refunds follow the Refund and Return Policy and applicable law.
 
-## 6. If Something Is Wrong
+## 6. Problems After Delivery
 
-If an item arrives damaged, faulty, or incorrect, contact us as soon as possible with your order number, a description of the problem, and photos where helpful. The [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md) explains time limits, exchanges, and refunds.
+Contact us with your order number, a description of the problem, and photos where helpful and safe to obtain. Stop using potentially unsafe hardware. The Refund and Return Policy explains reporting periods and next steps.
 
-## 7. Changes to This Policy
+## 7. Changes
 
-We may update this policy as our process changes. Every change is recorded in this repository's history.
+Updates identify their effective date; prior versions remain in repository history.

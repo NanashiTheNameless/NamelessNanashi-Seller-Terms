@@ -1,10 +1,10 @@
 # Refund and Return Policy
 
-**Effective date:** October 28, 2026
+**Effective date:** November 28, 2026
 
-Need help with an order or a change of plans? This policy explains returns, exchanges for faulty devices, cancellations, and refunds for purchases from **NamelessNanashi**. Physical orders ship only within the United States unless we accept an international shipping request in writing, and accepted international orders do not get free returns or exchanges (see Section 1); coding, consulting, and other remotely delivered services are available internationally, where legally permitted. Purchases and service engagements are limited to customers who are at least 18 and meet the age requirement in our [Terms of Service](TERMS_OF_SERVICE.md).
+This policy explains returns, exchanges for faulty devices, cancellations, and refunds for purchases from **NamelessNanashi**. Physical orders ship only within the United States unless we accept an international shipping request in writing, and international voluntary returns and warranty eligibility are explained in Section 1; coding, consulting, and other remotely delivered services are available internationally, where legally permitted. Purchases and service engagements are limited to customers who are at least 18 and meet the age requirement in our [Terms of Service](TERMS_OF_SERVICE.md).
 
-Please read this policy alongside those Terms. If we both accept a written agreement for your order, it takes priority on the topics it specifically covers. A separate written warranty takes priority for its coverage and claim process.
+This policy applies alongside the Terms of Service. If we both accept a written agreement for your order, it takes priority on the topics it specifically covers. A separate written warranty takes priority for its coverage and claim process.
 
 **Your legal rights still apply.** A final-sale label, return deadline, or requirement to get approval does not take away a remedy the law requires for a defect, missing delivery, or other problem. This includes any cancellation or refund rights that apply to international service customers.
 
@@ -12,7 +12,7 @@ Please read this policy alongside those Terms. If we both accept a written agree
 
 Return options depend on what you bought. A return simply because you changed your mind needs our approval, unless your written agreement or the law says otherwise. Problems with an item, project cancellations, and warranty claims have their own sections below.
 
-**The default return-request window and Limited Hardware Warranty period are both 14 calendar days after delivery.** Return eligibility and warranty coverage are different, as explained below. Any longer rights required by law still apply.
+**The default change-of-mind return-request window is 14 calendar days after delivery. The Limited Hardware Warranty covers 30 calendar days after delivery.** Return eligibility and warranty coverage are different, as explained below. Any longer rights required by law still apply.
 
 **Standard hardware** is hardware we regularly stock and do not make to order or customize for a customer. Hardware built for an order, even to an existing design, and hardware designed or modified to your requirements are not standard hardware. We identify made-to-order or custom status in the listing or quote before payment.
 
@@ -20,15 +20,15 @@ Deadlines use **America/Chicago time** and end at **11:59 p.m.** Calendar days i
 
 ### International Orders
 
-**Because international shipping costs are too high, physical orders we accept for international shipping are not eligible for change-of-mind returns under Section 2 or the no-charge replacement exchange under the Limited Hardware Warranty in Section 5, including the exchange without sending the device back, unless we expressly agree otherwise in writing for that order.** If an international order arrives faulty, damaged, or incorrect, contact us by email or Discord. We'll provide any remedy required by applicable law, and we may offer another resolution at our discretion. You pay any international shipping, duties, import taxes, and customs fees for anything sent back or re-sent, unless applicable law requires otherwise. Any rights that the law of your country gives you and that cannot be waived still apply.
+**Because international shipping costs are too high, physical orders we accept for international shipping are not eligible for change-of-mind returns under Section 2 or the no-charge replacement exchange under the Limited Hardware Warranty in Section 5, including the exchange without sending the device back, unless we expressly agree otherwise in writing for that order.** If an international order arrives faulty, damaged, or incorrect, contact us by email or Discord. We correct seller-caused defects and fulfillment errors and cover necessary corrective shipping, including unavoidable duties or fees caused by our corrective shipment. Carrier-caused loss or damage follows the claim-funded process in Section 5, subject to applicable law. Other international shipping, duties, import taxes, and customs fees remain your responsibility unless an agreement or law provides otherwise. Any rights that the law of your country gives you and that cannot be waived still apply.
 
 ## 2. Standard Hardware Returns
 
 If you changed your mind about standard hardware that isn't custom or altered, please ask for a return within **14 calendar days after delivery**. We consider requests individually; approval is not guaranteed. The item must be unused, complete, and in a condition we can resell.
 
-Please contact us before sending anything back. If we approve the return, we'll give you the address, a date to send it by, packing instructions, and an explanation of any costs deducted from your refund.
+Please contact us before sending anything back. If we approve the return, we'll give you the address, a date to send it by, packing instructions, and explain the types of deductions that may apply.
 
-Where the law allows, deductions may include the restocking fee below, original shipping costs, payment fees we cannot recover and have told you about, or documented loss in value from damage or missing parts. We won't charge twice for the same loss or deduct more than the amount otherwise due to you.
+Where the law allows, deductions may include the discretionary restocking fee below, original shipping costs, unrecoverable payment-processing fees disclosed before return, or documented loss in value from damage or missing parts. We won't charge twice for the same loss or deduct more than the amount otherwise due to you.
 
 ## 3. What Usually Cannot Be Returned
 
@@ -44,49 +44,49 @@ These limits do not remove a remedy we owe for a defect, incorrect work, an unfu
 
 ## 4. Cancellations, Services, and Custom Work
 
-If you need to cancel, please let us know as soon as you can. We may not be able to stop an order already in progress, but any cancellation rights required by law still apply.
+Ask to cancel promptly. Work or dispatch already underway may be difficult to stop; mandatory cancellation rights remain.
 
-For custom work and services, you pay for work actually completed before cancellation and agreed costs we have committed to and cannot recover. Any project-stage payment schedule or cancellation terms we both accepted apply where the law allows. Starting work does not, by itself, make your entire unused balance non-refundable.
+For custom work/services, you pay for work actually completed and agreed unrecoverable costs. We explain the calculation, avoid double charges, and refund any balance owed. Starting work alone does not make the entire unused balance non-refundable. Agreed project-stage terms apply where lawful, and failure to deliver preserves your remedies.
 
-We'll explain how we calculated the amount due and refund any extra you've already paid. We won't count the same work or expense twice. If we fail to do the agreed work, you still keep any remedy you're entitled to.
+Customer-caused delays follow the [Terms](TERMS_OF_SERVICE.md#delays-caused-by-the-customer). They do not alone create a right to delay penalties or discounts, or remove mandatory cancellation/refund rights.
 
-Customer-caused delays are handled under Section 7 of our [Terms of Service](TERMS_OF_SERVICE.md#delays-caused-by-the-customer). A delay attributable to you does not by itself entitle you to a delay penalty or discount. This does not remove any cancellation or refund right required by law.
+International services/digital work may have local cooling-off rights and require a separate request/consent before early performance. We provide required information and obtain that consent; accepting these policies alone does not waive those rights.
 
-For international services or digital work, local law may give you a cooling-off period or require a separate request or consent before work starts or digital content is supplied during that period. Where those rules apply, we'll provide the required information and obtain the required request or consent. Accepting this policy alone does not waive those rights. Any cancellation charge must follow those rules.
+**We may cancel any order for any reason or no reason**, subject to law, under the [Terms](TERMS_OF_SERVICE.md#4-orders-pricing-and-acceptance). Canceled unfulfilled items/services are refunded with applicable taxes and no processing/restocking deduction. Canceled unshipped items include their shipping charges. Legally required delay notices, cancellation options, larger refunds, and shorter deadlines still apply.
 
-We may cancel any order for any reason or no reason, as described in Section 4 of our [Terms of Service](TERMS_OF_SERVICE.md#4-orders-pricing-and-acceptance). If we cancel an unfulfilled item or service, we will refund the amount paid for that item or service, including applicable taxes, without processing or restocking deductions. **If we cancel an item before it ships, the refund is a full refund, including its shipping charges.** If a shipping delay gives you a right to cancel under applicable law, we will provide the required notice and full refund for the canceled portion, including any shipping charges required by law, within the required period.
-
-**Promotion codes have no cash value.** If an order is held for exceeding a promotion code's limits under our [Terms of Service](TERMS_OF_SERVICE.md#promotion-codes), we may cancel it and refund the amount actually paid. A refund never exceeds the amount actually paid, so a fully free order has nothing to refund. Refunds do not restore a used promotion code.
+We may revoke codes for suspected problems or at our discretion under the [promotion rules](TERMS_OF_SERVICE.md#promotion-codes), and may honor or cancel/refund affected orders. Codes have no cash value. Refunds cannot exceed what you paid, and do not restore used codes.
 
 ## 5. Defective, Damaged, or Incorrect Items
 
-If an item arrives damaged, faulty, incomplete, or significantly different from your order, please get in touch as soon as you can. Report a fault within the **14-calendar-day warranty period after delivery**, unless your order specifies a different period before purchase. Any longer warranty or legal rights still apply, including rights concerning defects discovered later.
+If an item arrives damaged, faulty, incomplete, or significantly different from your order, please get in touch as soon as you can. **Shipping damage must be reported as soon as possible and no later than 14 calendar days after delivery**, following the process below. For a covered hardware defect, report the fault within the **30-calendar-day warranty period after delivery**, or a longer period promised before purchase. Any longer warranty or legal rights still apply, including rights concerning defects discovered later.
 
-Include your order number, a description of the problem, and photos or video if reasonably available and safe to obtain. Do not keep using a potentially unsafe item to reproduce a problem. Keep relevant packaging if possible for a shipping claim.
+Include your order number, a description of the problem, and photos or video if reasonably available and safe to obtain. Do not keep using a potentially unsafe item to reproduce a problem. For shipping damage, retain the item, shipping label, and all original packaging safely for the carrier claim, as explained below.
 
 We may ask you to try reasonable, safe troubleshooting steps or send the item for inspection so we can understand what went wrong. We will give you an expected assessment time when arranging the return, explain any delay, and resolve covered claims within a reasonable time or any shorter period required by law.
 
-### Limited Hardware Warranty - Exchanges When the Fault Is Ours
+### Shipping Damage and USPS Claims
 
-NamelessNanashi provides this limited warranty for standard hardware purchased from us, as defined in Section 1. It does not cover physical orders we accepted for international shipping unless we expressly agree otherwise in writing for that order, as explained under International Orders in Section 1. **The default coverage period is 14 calendar days after delivery**, unless a different period is stated in writing for your order before purchase. Contact us within that period with your order number or other reasonable proof of purchase and a description of the fault. You do not need to complete troubleshooting or ship the device within those 14 days if you reported the fault on time. A timely claim stays open until it is resolved; our assessment or shipping time does not cancel it.
+**Report shipping damage as soon as possible and within 14 calendar days after delivery**, identifying the order and damage. Supporting evidence may follow. This lets us file promptly; USPS has its own filing deadlines, which depend on service and may run from mailing.
 
-A replacement device receives coverage for the longer of (a) the remaining Limited Hardware Warranty period on the original device or (b) 14 calendar days after delivery of the replacement, unless a longer period is stated in writing or required by law. Replacing a device does not close a timely claim if the replacement fails to resolve the reported problem. Any longer rights required by law still apply.
+**Once USPS accepts the shipment, it is responsible for loss or damage it causes**, subject to its service/insurance terms, limits, and [claim requirements](https://www.usps.com/help/claims.htm). You report the problem and provide supporting documentation; we file the claim and handle the outcome. Keep the item, label, and packaging safely, provide available photos, and cooperate with any required inspection. Await instructions before return, repair, or disposal; unsafe hardware needs appropriate handling.
 
-**If a standard, non-custom device is faulty because of something we did wrong, we'll offer a replacement device at no charge once we confirm the cause. You pay return and replacement shipping, unless a written warranty or applicable law requires us to cover those costs.** This includes faults caused by our assembly, workmanship, or configuration. It applies even if you've opened or used the eligible device; the unused-item and change-of-mind return limits do not apply to these exchanges.
+**Voluntary replacements or refunds for carrier-caused shipping damage depend on USPS approving the claim and our receiving payment.** We arrange a no-cost replacement where available and the proceeds cover the replacement and necessary shipping. Otherwise, we discuss a repair or refund within the proceeds received. A denied claim provides no funds for this voluntary remedy. Late reporting or missing evidence may prevent recovery. Carrier-caused loss follows the same claim-funded process; report non-delivery promptly. Our responsibility for seller-caused damage and remedies required by law still apply.
 
-**Made-to-order, custom-built, or custom-modified hardware is excluded from this exchange offer unless we expressly state otherwise in writing for your order.** This exclusion does not remove any remedy required by an applicable warranty or law.
+### Limited Hardware Warranty - Defective Components, Materials, and Workmanship
 
-Please contact us by email or on Discord before sending the device back. We'll arrange the return and, unless we agree otherwise, inspect the device before sending a replacement. **The replacement may be new or refurbished.** Refurbished replacements are tested to confirm they work and meet the agreed specifications. We'll identify the replacement's condition before arranging the exchange or authorizing any destruction. The replacement will be the same model and meet the agreed specifications; a different model or substitute requires your agreement.
+NamelessNanashi provides this warranty for **standard hardware**, subject to the international and custom-hardware eligibility rules above. **Coverage lasts 30 calendar days after delivery**, or a longer period promised before purchase. Report the fault within that period with your order number or reasonable proof of purchase. Troubleshooting/shipping can follow; a timely claim remains open until resolved.
 
-You are responsible for shipping the faulty device to us and for shipping the replacement to you within the United States, even when the fault is ours, unless a written warranty or applicable law requires otherwise. We'll explain the shipping costs and payment arrangements before you send the device back. There is no restocking, payment-processing, or exchange fee. We'll let you know the expected replacement timing and keep you informed about delays. If a suitable replacement is unavailable, we'll offer a repair with your agreement or a refund for the faulty device, including applicable taxes. Shipping charges remain non-refundable as explained in Section 8. Any remedy or deadline required by law takes priority.
+Coverage includes defective components/materials under normal intended use and faults in our assembly, workmanship, or configuration. Carrier-caused transit damage follows the shipping-claim process above. You need not prove we manufactured a faulty component or pursue its manufacturer first. Opened or used eligible devices qualify; change-of-mind restrictions do not apply.
 
-For other confirmed problems we're responsible for, we'll provide the remedy required by your warranty, agreement, or the law. Where we can choose how to resolve the problem, we may offer a repair, replacement parts, or a refund. Store credit is optional and will not replace a refund legally owed without your agreement.
+We offer a replacement at no charge for confirmed covered faults and cover reasonable necessary return/replacement shipping through a prepaid label or agreed reimbursement. Assessment and potential costs are arranged before return. Optional shipping upgrades require agreement. Covered claims have no inspection, processing, restocking, or exchange fee.
 
-This exchange promise does not cover faults caused by customer or third-party misuse, improper installation or power, accidents, liquid exposure, normal wear, modifications, or repairs, unless a warranty or law provides otherwise. A modification or third-party repair does not automatically exclude coverage for an unrelated fault caused by us.
+Replacements may be **new or tested refurbished**, disclosed before exchange, and meet the agreed specifications. A different model needs your agreement. Coverage is the remaining original period or **30 days after replacement delivery**, whichever is longer. A replacement that fails to resolve the reported problem does not close the claim. If a suitable replacement is unavailable, we offer an agreed repair or refund including taxes and attributable original shipping under Section 8. We provide expected timing and updates; legal deadlines take priority.
 
-To request warranty service, email **NamelessNanashi** at **Nanashi@NamelessNanashi.dev** or contact **NamelessNanashi** on Discord (account ID: `221701506561212416`). Describe the fault and identify your order and device. Wait for our return instructions or explicit written approval of the optional destruction process below before taking further action. Written approval has the meaning given in Section 4 of our [Terms of Service](TERMS_OF_SERVICE.md#4-orders-pricing-and-acceptance). Our legal correspondence address is listed in Section 12; routine warranty claims should use email or Discord.
+Made-to-order, custom-built, and custom-modified hardware are excluded unless expressly included in writing. Customer/third-party misuse, unsuitable power, improper installation, accidents, liquids, wear, modifications, or repairs are excluded only for the faults they cause. An unrelated covered defect remains covered.
 
-We do not disclaim or shorten implied warranties for devices covered by this written warranty. General disclaimers and liability limits in our Terms do not reduce the exchange, repair, or refund remedies promised here. To the extent the Terms exclude or limit incidental or consequential damages, some states do not allow that exclusion or limitation, so it may not apply to you. This warranty gives you specific legal rights, and you may also have other rights which vary from state to state.
+Contact our listed email or Discord account before return and follow the instructions. Written approval follows the definition in the [Terms](TERMS_OF_SERVICE.md#4-orders-pricing-and-acceptance). Necessary postal requests are covered in Section 12. Communication restrictions for misconduct do not remove warranty remedies.
+
+**We do not disclaim or shorten implied warranties for covered devices.** General Terms disclaimers/caps do not reduce these repair, exchange, or refund promises. Some states prohibit excluding incidental/consequential damages, so that limitation may not apply. This warranty gives specific legal rights; other rights vary by state. Mandatory remedies remain effective.
 
 ### If Inspection Finds No Covered Fault
 
@@ -96,49 +96,43 @@ If no covered fault is established, we'll discuss returning your device or, if a
 
 ### Exchanges Without Sending the Device Back
 
-**You may ask us about this option, but approval is entirely at our discretion and is not guaranteed. Do not destroy your hardware unless we explicitly approve this option in writing for your specific device and exchange and provide instructions. Asking for it, or reading this policy, is not permission to destroy anything.**
+You may request video-confirmed destruction, or we may offer it, to avoid unnecessary return shipping. **It is optional, discretionary, and for exchanges only—not refunds.** You may always choose the approved return process instead.
 
-**This option is only for approved exchanges. It is not available for refunds or returns for a refund.** Destroying the hardware does not count as returning it for a refund and does not create a right to a refund. If you want a refund instead of an exchange, contact us before taking any action and follow the normal return process. Any rights required by law still apply.
+**Do nothing until we give explicit written approval and safe instructions for your particular order, device, and exchange.** Approval identifies the device, method, video requirements, reserved replacement, model/specifications, new/refurbished condition, any agreed substitute, shipping arrangements, and expected dispatch date. We reserve a suitable replacement before authorizing destruction.
 
-We may offer video-confirmed destruction ourselves or approve your request for it to save you the cost of shipping the faulty hardware back. **This is entirely optional. You can always choose to ship the device back through the approved return process instead.** Whether you decline the option or we decline your request, an otherwise eligible exchange remains available through the normal return process. If you choose an approved destruction option, you must use the method and specifications we provide and record the process on video.
+Follow only the approved method and send the required video privately, avoiding unrelated personal information. Once verified, we complete the exchange without requiring the destroyed item back. Following our approved instructions does not disqualify the claim. If we cannot supply the promised replacement afterward, we offer an accepted alternative or refund the device, taxes, and attributable original shipping.
 
-Wait for our explicit written approval and instructions before doing anything to destroy the device. We'll provide the destruction method, the parts it applies to, and what the video must clearly show to identify the device and confirm that you followed our instructions. Please send the video privately by email or Discord; you do not need to post it publicly or include unrelated personal information.
+**Hazardous devices or methods are excluded.** This includes batteries, mains circuitry, hazardous stored energy/substances, unresolved safety incidents/recalls, and items needed for a carrier claim/inspection. Do not burn, heat, crush, puncture, drill, create dangerous fragments/dust, expose hazardous internals, bypass safety features, or demonstrate destruction on a person or animal. Disconnect external power and attached equipment before an approved action. Stop if uncertain or if unexpected heat, odor, damage, or resistance occurs; contact us for a safe alternative without penalty.
 
-**Before authorizing destruction, we will confirm and reserve an available replacement.** Our written approval will identify your order and device, the replacement model and specifications, whether it is new or refurbished, any agreed substitute, the replacement shipping cost and payment arrangements, and the expected dispatch date after video verification and any agreed shipping payment. If we cannot secure a suitable replacement, we will not authorize destruction; we'll discuss the normal return process or another available remedy instead.
-
-Once we verify that the video meets the agreed requirements, we'll proceed with the approved exchange without requiring the hardware back. Destruction carried out under our written instructions will not itself disqualify that exchange. Destroying a device without our prior approval does not qualify it for this option.
-
-If we later cannot supply the promised replacement after you followed our approved destruction instructions, we'll offer an alternative you accept or refund the device price and applicable taxes, plus any shipping refund required by law. We will not require you to return hardware we authorized you to destroy. This addresses our failure to complete an approved exchange; it does not make destruction an option for requesting a refund.
-
-Only proceed if you want to use this option and can follow the instructions safely. Do not attempt a method that could injure someone. You can choose the normal return process for any reason, including if you are unsure or cannot safely record the process. Contact us for return instructions before mailing the device. If you choose destruction, dispose of the remains through an appropriate electronics disposal service.
-
-This option does not change exchange eligibility or the exclusion for made-to-order and custom hardware. When we waive the return, there is no return shipping to pay, but you still pay replacement shipping unless a written warranty or applicable law requires otherwise. Shipping charges already paid remain subject to Section 8. Your warranty and legal rights still apply.
+Use suitable electronics recycling afterward. Unsafe items need agreed handling and shipping instructions. Normal exchange eligibility, including custom/international exclusions, still applies. We cover necessary replacement shipping for covered defects or seller error; other discretionary costs require agreement. Mandatory legal rights remain effective.
 
 ## 6. Restocking Fee and Other Deductions
 
-An approved voluntary return of a non-defective item may carry a restocking fee of **up to 20% of the item's purchase price**, excluding taxes and shipping. We will identify the applicable percentage or amount before you send the return.
+An approved voluntary return of a non-defective item may carry a **restocking fee of up to 20% of the item price, excluding tax and shipping, at our discretion**. We assess the fee after receiving and inspecting the item, taking its condition and the work needed to restock it into account. We explain the final fee and other permitted deductions with your refund.
 
-No restocking or payment-processing fee applies to a return or exchange caused by our error, a confirmed defect for which we are responsible, or our cancellation of an unfulfilled order. Any deductions remain subject to applicable law. We will provide an explanation of deductions from an approved refund.
+No restocking or processing fee applies to seller error, covered defects, or our cancellation of unfulfilled orders. Shipping or loss-in-value deductions cannot duplicate costs already charged. All deductions remain subject to law.
 
 ## 7. Return Shipping
 
 For an approved change-of-mind return, you pay return shipping and any optional insurance and, to the extent permitted by law, bear the risk of loss during return transit. Use suitable packaging and a tracked service. If we provide a prepaid label for such a return, we will disclose any label charge before deducting it.
 
-For a faulty-device exchange, you pay any required return shipping and replacement shipping, including when the fault is ours, unless a written warranty or applicable law requires us to cover those costs. If we approve the video-confirmed destruction option in Section 5, no return shipment is required, but you still pay replacement shipping. If we arrange a shipping label, we'll tell you its cost and how to pay before issuing it.
+For a confirmed covered defect, seller-caused damage, incorrect item, missing part, or other fulfillment error, **we cover reasonable necessary return and corrective shipping**, whether the remedy is repair, replacement, or refund. We provide a prepaid label or agree reimbursement before shipment. If we supplied a wrong item, do not pay to return it without first contacting us for arrangements. We bear transit risk when our label and reasonable packing instructions are used. Carrier-caused damage follows the claim-funded process in Section 5; seller-caused faults and mandatory legal remedies remain separate.
 
-You also pay return shipping when returning an item for a refund, including when the fault is ours. We do not reimburse shipping costs unless a written warranty or applicable law requires us to do so. Please contact us for return instructions before buying a label or sending an item.
+If inspection establishes no covered fault, shipping and any separately approved inspection fee follow Section 5. We disclose potential charges and obtain agreement before charging; there is no automatic fee merely for an unsuccessful troubleshooting attempt. Do not ship unsafe or damaged-battery hardware until we provide appropriate instructions.
 
-## 8. Shipping Charges Are Non-Refundable
+For an approved exchange without return under Section 5, no return shipment is needed. We still cover reasonable necessary replacement shipping for a covered defect or seller error.
 
-**We do not refund original, return, or replacement shipping charges**, including for returns or exchanges involving a fault caused by us, unless we cancel an item before it ships (Section 4) or a written warranty or applicable law requires otherwise. An approved refund normally covers the item and applicable taxes, less any permitted deductions, without shipping charges.
+## 8. Original and Corrective Shipping Charges
 
-This does not allow us to withhold shipping charges that must be included in a legally required refund, including a required full refund for an unshipped order. Cancellation of unfulfilled orders is governed by Section 4.
+**For seller error or a confirmed covered defect, refunds include the item price, applicable taxes, and attributable original shipping charges, including any paid shipping service for those items.** Refunds for carrier-caused loss or damage follow Section 5 and are limited to claim proceeds received unless applicable law requires more. A full-order refund for seller error or a covered defect includes the full original shipping charge. For a partial refund, we explain a reasonable allocation; if our error makes the whole shipment unusable and the whole order is returned, we refund all original shipping. We also cover the necessary return/corrective costs described in Section 7 without restocking or payment-processing deductions.
+
+For an approved change-of-mind return, original shipping is normally not refunded and you pay return shipping, subject to any greater refund required by law. A cancellation before shipment includes the canceled item's shipping charges as explained in Section 4. We never withhold shipping charges that a mandatory cancellation or refund right requires us to repay.
 
 ## 9. Refund Method and Timing
 
 Approved refunds go to the original payment method where available. If that method cannot receive the refund, we will agree with you on another lawful method; we will not substitute store credit without your agreement.
 
-For voluntary returns, we aim to inspect the item and issue an approved refund within **10 business days after receiving it**. For service cancellations, we aim to determine the balance and issue any refund within **10 business days after confirming cancellation**. If review takes longer, we will explain the delay and provide an updated estimate.
+We aim to inspect returns and submit refunds owed within **10 business days after receiving the item**. For service cancellations, we aim to determine the balance and submit any refund within **10 business days after receiving the cancellation request**. Other no-return refunds have a target of **10 business days after entitlement is established**; canceled unshipped goods have a target of **7 calendar days after cancellation**. These are processing targets, not guaranteed deadlines. If processing takes longer, we explain the delay and provide an updated estimate.
 
 If the law requires a faster refund, that deadline takes priority. We won't delay a required refund for an unshipped order while waiting for a return or inspection. Your bank or payment provider may take extra time to show the funds. Please contact us if a refund hasn't arrived after the processing period we give you.
 
@@ -150,7 +144,7 @@ We may provide relevant order records, delivery evidence, communications, or pro
 
 ## 11. Warranty Claims
 
-Our Limited Hardware Warranty is set out in Section 5, including its default 14-day coverage period, exclusions, shipping costs, and claim process. Any different coverage period must be stated in writing for your order before purchase. If a product includes additional written warranty coverage, follow its claim instructions as well. Nothing in this policy limits any warranty or remedy imposed by law, and a new policy version does not shorten coverage already promised for an earlier order unless you choose to use that version for the order.
+Our Limited Hardware Warranty is set out in Section 5, including its default 30-day coverage period, exclusions, shipping costs, and claim process. Any longer promised coverage period must be stated in writing for your order before purchase. If a product includes additional written warranty coverage, follow its claim instructions as well. Nothing in this policy limits any warranty or remedy imposed by law, and a new policy version does not shorten coverage already promised for an earlier order unless you choose to use that version for the order.
 
 ## 12. How to Request Help
 

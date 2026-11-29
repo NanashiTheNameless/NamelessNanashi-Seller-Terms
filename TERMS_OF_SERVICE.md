@@ -1,10 +1,10 @@
 # Terms of Service
 
-**Effective date:** October 28, 2026
+**Effective date:** November 28, 2026
 
-Thanks for your interest in **NamelessNanashi** ("we," "us," "our"). These Terms of Service ("Terms") explain what to expect when you buy our hardware, software, custom work, or services, or use our website. By placing an order or otherwise accepting these Terms, you agree to them.
+These Terms of Service ("Terms") govern purchases of hardware, software, custom work, and services from **NamelessNanashi** ("we," "us," "our") and use of our website. By placing an order or otherwise accepting these Terms, you agree to them.
 
-Please read these Terms before ordering. If something is unclear, contact us and we'll help explain it. If you do not agree, please do not place an order or use our products or services.
+If you do not agree to these Terms, do not place an order or use our products or services.
 
 Our [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md) explains cancellations, returns, and refunds. Our [Privacy Policy](PRIVACY_POLICY.md) explains how we handle personal information.
 
@@ -28,20 +28,13 @@ We may sell OpenShock-related hardware, custom hardware, assembled kits, firmwar
 
 ### Free Lifetime Best-Effort Support
 
-**Every buyer gets free, lifetime, best-effort support.** This covers all hardware, software, custom work, and services you buy from us, with no extra charge and no expiration date, for as long as NamelessNanashi operates. Support means help by email or Discord, such as answering questions, explaining setup and use, and helping troubleshoot problems with what you bought.
+**Every buyer gets free, lifetime, best-effort support** for purchases from us, with no expiration date, for as long as NamelessNanashi operates. This means email or Discord help with questions, setup, and troubleshooting.
 
-**Free support is subject to our availability and is not guaranteed.** "Best effort" means we will make a genuine attempt to help when we are available, but we do not guarantee that support will be available at any particular time, a response time, or that every problem can be solved. Free support does not include new features, custom modifications, ongoing maintenance, future compatibility updates, repairs, replacement parts, or other new work; those need a separate agreement on scope and price before they begin.
+Support depends on availability. We genuinely try to help, but cannot guarantee availability, response times, or a fix. New features, modifications, ongoing maintenance, compatibility updates, repairs, and replacement parts require a separate agreement.
 
-**We may decline, limit, or end free support at our discretion.** For example, we may do so if someone:
+**We may decline, limit, or end free support at our discretion.** Examples include persistent noncooperation, unreasonable demands, repeatedly ignoring guidance, harassment, abuse, threats, or discrimination. We may also act when someone falsely claims our endorsement or uses our name to promote unlawful conduct, threats, or targeted harassment.
 
-- Is persistently uncooperative or makes unreasonable demands.
-- Repeatedly ignores our instructions or guidance.
-- Behaves unacceptably toward us or anyone else, including through harassment, abuse, threats, or discrimination.
-- Could harm NamelessNanashi's reputation through association, such as by misrepresenting their relationship with us or connecting us to unlawful, hateful, or harmful activity.
-
-Posting an honest review, complaint, or feedback about us is never a reason to refuse support. This does not protect content that is knowingly false, defamatory, harassing, or reveals someone's private information. Refusing free support does not by itself affect orders, warranty claims, refunds, or other remedies owed under these Terms, the Refund and Return Policy, a written agreement, or applicable law.
-
-Support is not a warranty. It does not extend the Limited Hardware Warranty period, change return eligibility, or reduce any warranty, remedy, or legal right you have.
+Honest reviews, complaints, and feedback are never grounds for refusing support. This protection does not cover knowingly false, defamatory, harassing, or privacy-invasive content. A support decision does not remove accepted-order obligations, warranty coverage, refunds, or legal remedies. Support is not a warranty and does not extend return or warranty periods.
 
 ## 3. Compatibility
 
@@ -61,27 +54,28 @@ If we cancel an unfulfilled item or service, we will refund the amount paid for 
 
 ### Promotion Codes
 
-Promotion codes are optional and issued only by us. A code may give a percentage or fixed discount, a free item, free shipping, waived handling, or access to unlisted items. A code may have an expiration date, a total usage limit, a per-person usage limit, or a purchase requirement, and may or may not combine with other codes. We may change or end a code's availability for future checkouts.
+Codes may offer discounts, free items/shipping, waived handling, or access to unlisted items. Their stated expiry, usage, purchase, and combination rules apply.
 
-**Promotion codes have no cash value.** A discount can reduce an order to $0 but not below it. Unused value is discarded and never becomes cash, credit, a balance, or carry-over. A code is used only when a purchase succeeds; an abandoned or expired checkout returns the use. Refunds do not restore a used code.
+**We may suspend, cancel, revoke, restrict, or change any code, including a previously issued code, at any time at our discretion, for any reason or no reason, subject to law.** Suspected misuse, fraud, errors, unintended discounts, or any other problem are sufficient; proof of a violation is not required. An unfinished checkout may need restarting. For an affected paid order, we may honor the agreed price or cancel/refund it; higher charges require your agreement.
 
-**Per-person limits apply per individual and per household or shipping address.** We do not use customer accounts, so we check these limits by:
+Codes have no cash value, credit balance, or carry-over. They count as used when purchase succeeds; abandoned/expired checkouts release unused reservations. Refunds do not restore used codes.
 
-- **Email:** for a per-person code, the store asks for your email on our site before checkout. It is passed to Stripe and cannot be changed in Stripe's form. If that email has already used the code the maximum number of times, including checkouts still in progress, checkout is refused before payment.
-- **Shipping address:** after payment, we compare the shipping address with earlier uses of the same code. An order that goes over the limit, such as one using a different email at the same address, is held for manual review.
+**Per-person code limits apply per individual and household. Orders using the same shipping address are treated as one household unless you explicitly explain why they should be treated separately.** We review such explanations individually.
 
-Do not try to get around a code's limits, such as by using multiple emails, guessing codes, or sharing a code that says it is personal. Repeated invalid code attempts are rate limited. We may refuse or cancel an order that goes over a code's limits or breaks these rules, as described above, and refund the amount actually paid, or honor it at our discretion.
+For per-person codes, we collect email before checkout and check prior/reserved uses. After payment, normalized address/name checks can hold the order for manual review under the household rule above. These checks do not remove our discretion to revoke codes or cancel orders.
+
+Do not evade limits through multiple emails, guessed codes, or sharing personal codes. Invalid attempts are rate-limited. We may hold, decline, or cancel an affected order and refund amounts owed, or honor the discount.
 
 ### How We Count Deadlines
 
-Unless we agree otherwise in writing, deadlines in these policies use **America/Chicago time (Central Time, including daylight saving time when applicable)**. A deadline stated as a date ends at **11:59 p.m.** on that date.
+Deadlines use **America/Chicago time**, including daylight saving time, and end at **11:59 p.m.** unless otherwise agreed or legally required.
 
-- **Calendar days** include weekends and holidays. The day after delivery or another triggering event is day 1. For example, a 14-calendar-day period after delivery on September 1 ends at 11:59 p.m. Central Time on September 15. It does not automatically move to the next business day.
-- **Business days** are Monday through Friday, excluding observed US federal holidays. Counting starts on the first business day after the triggering event. This definition does not promise that we are available for support every business day.
-- **Requests and fault reports** count when successfully sent to our listed email address or the Discord account ID above, based on the message timestamp, not when we read or answer them. Keep a copy. If a message fails to send or is returned as undeliverable, try the other contact method promptly.
-- **Return shipping deadlines** are separate from the deadline to request a return. An approval will state the send-by date; unless we expressly say otherwise, that means handing the package to the carrier by that date, not its arrival here.
+- **Calendar days:** weekends and holidays count; the day after delivery or another trigger is day 1. A 14-day period after September 1 ends September 15.
+- **Business days:** Monday–Friday, excluding observed US federal holidays, starting on the next business day.
+- **Requests:** count when successfully sent to our listed email or Discord account, not when we reply. Identify the order/device and request or fault; supporting evidence can follow. If delivery fails, try the other channel promptly.
+- **Return send-by dates:** mean handing the parcel to the carrier unless approval says otherwise, and are separate from request deadlines.
 
-A timely request must identify the order or device sufficiently for us to find the purchase and explain the return request or fault. Supporting photos, videos, and troubleshooting can follow as reasonably needed; waiting for our reply does not make an otherwise timely request late. Any deadline or counting rule required by law takes priority, including for refunds and privacy requests.
+Keep a copy of your message. Timely claims remain timely while awaiting our response. Mandatory legal deadlines and counting rules take priority.
 
 ## 5. Payment
 
@@ -91,45 +85,37 @@ If payment fails, is reversed, or appears fraudulent, we may investigate and sus
 
 ## 6. Shipping and Delivery
 
-Shipment and delivery estimates are different: shipment is when an item leaves us, and delivery is when it reaches you. Estimates do not remove our obligations under applicable shipping laws. If we cannot ship within the stated period, or the period required by law when none is stated, we will provide the required delay notice, cancellation option, and refund. We will obtain consent to a delay when required.
+Shipping estimates concern dispatch; delivery estimates concern arrival. If dispatch is delayed beyond the stated or legally required period, we provide required notice, delay-consent/cancellation options, and refunds.
 
-Where the law allows, you take responsibility for loss in transit once we hand the package to the carrier. Any delivery protections required by law still apply. If a package is lost or damaged, please contact us so we can investigate with the carrier and provide any remedy we owe.
+**Once the carrier accepts a shipment, it is responsible for loss or damage it causes, subject to its service, insurance, and claim terms.** You report the problem and provide supporting documentation; we file the claim and handle the outcome. We remain responsible for our own errors, including inadequate packaging, and any obligations imposed by law.
 
-You are responsible for providing a correct shipping address. If a package is returned because of an incorrect address you supplied, refusal, or failure to claim it, we will contact you about reshipment or cancellation. You may be responsible for reasonable additional shipping costs and any restocking fee permitted by the Refund and Return Policy and applicable law. Contact us promptly about address corrections; changes may not be possible after shipment.
+**Report shipping damage as soon as possible and within 14 calendar days after delivery.** Provide your order details and available photos or other documentation. We handle the USPS claim. Any voluntary replacement or refund depends on claim approval and payment received; a no-cost replacement is available where the proceeds cover the replacement and necessary shipping. Keep the item and packaging safely for evidence and await instructions before returning or disposing of them. The [Refund Policy](REFUND_AND_RETURN_POLICY.md#shipping-damage-and-usps-claims) explains alternatives and your rights.
+
+Provide a correct address and report corrections promptly. If your incorrect address, refusal, or failure to collect causes a return, we discuss reshipment/cancellation and reasonable permitted costs.
+
+### Force Majeure
+
+Events beyond reasonable control, such as disaster, war, government restrictions, or widespread utility/transport disruption, may excuse affected performance while prevented. The affected party promptly gives notice, mitigates the impact, and provides updates. If prevention lasts over 30 calendar days, either party may cancel the unfulfilled portion. Required shipping notices, cancellation/refund rights, and payment for properly completed work remain effective. Ordinary workload, lack of funds, and avoidable sourcing problems do not qualify.
 
 ## 7. Custom Work
 
-Custom work starts with the specifications, written requirements, or project stages we agree on. Please give us accurate information, review work promptly, and make sure your intended use is lawful.
+Before work begins, the accepted quote/scope identifies deliverables, included source/design files, price/payment stages, expected schedule, required customer input, review/acceptance process, and any included revisions, bug fixes, updates, or additional support.
 
-Unless we agree otherwise in writing:
+Provide accurate requirements and review work promptly. We are responsible for the agreed scope, not unstated expectations. Minor cosmetic differences must not materially affect description, quality, or function. Substitutions must meet agreed specifications; material changes need approval. Changes to scope, price, or schedule require agreement before additional work or costs.
 
-- Tell us about requirements that matter to you; we cannot promise to meet expectations that are not part of the agreed scope.
-- Minor cosmetic differences are acceptable only if they do not materially change the agreed description, quality, or function.
-- Part substitutions must meet the agreed specifications; material changes require your approval.
-- Changes after approval may require a revised scope, price, and schedule, which we will agree with you before doing the additional work.
+**Coding and consulting are one-off unless agreed otherwise.** Extra revisions, features, maintenance, or compatibility updates need a separate agreement; free best-effort support remains subject to Section 2.
 
-Before paid work begins, the quote or written scope will identify:
-
-- The work, files, code, hardware, or consulting session you are buying, including whether source files are included.
-- The price, payment stages, expected schedule, and information or access we need from you.
-- How we will check that the work meets the agreed requirements and how you will review and approve it.
-- Any included revision rounds, bug-fix period, updates, or support beyond the free best-effort support described in Section 2. If included, the scope will state their limits and when they end.
-
-**Coding and consulting are one-off engagements unless we agree otherwise in writing.** By default, the price covers the agreed deliverable or session, not additional revision rounds, ongoing maintenance, future compatibility updates, or support beyond the free best-effort support described in Section 2. Any extra work needs a separate agreement on scope and price before it begins.
-
-For a deliverable, we'll tell you when it is ready for review. Please either confirm acceptance in writing or explain how it falls short of the agreed requirements. We'll address those differences under the agreement and applicable law; a request for new features or changed preferences is additional work. For consulting sold as a session or block of time, completion means providing that session or time and any expressly agreed follow-up deliverables. Your silence alone does not count as approval of incomplete or nonconforming work.
-
-The one-off arrangement does not excuse a failure to deliver the agreed work or remove any correction, refund, or other remedy owed under the agreement or law. Cancellation and payment for completed work follow the Refund and Return Policy.
+We tell you when a deliverable is ready. Confirm acceptance or describe how it falls short; we address agreed requirements and remedies. Silence alone does not approve incomplete or nonconforming work. Consulting completion means providing the agreed session/time and expressly included follow-up. Cancellations and payment for completed work follow the Refund Policy.
 
 ### Delays Caused by the Customer
 
-Schedules depend on you providing agreed files, access, information, decisions, feedback, and payments on time. If missing, late, or inaccurate information, requested changes, or another action or omission by you delays the work, we may pause the affected work and move its completion date. We'll explain what is needed and provide a revised schedule that allows for the delay and reasonable time to restart.
+If missing or late files, access, information, decisions, payment, or requested changes delay work, we may pause it and revise the schedule, allowing reasonable restart time. We explain what is needed.
 
-**To the extent permitted by law, we are not responsible for delays caused by you and are not liable for penalties, late fees, damages, or discounts solely because of those delays.** This protection applies only to the part of a delay attributable to you. It does not excuse delays caused by us or remove cancellation, refund, or other rights required by law. Extra work or costs still require your written agreement before we incur or charge them.
+Where lawful, we are not liable for delay penalties, damages, or discounts solely attributable to your delay. This applies only to your part of the delay and preserves mandatory cancellation/refund rights. Extra work or costs still require written agreement.
 
 ## 8. Acceptable Use
 
-You may not use our website, products, or services for anything unlawful, abusive, unsafe, or intended to bypass safeguards. You may not interfere with our operations, other customers, or third-party systems. You may not export or transfer items in violation of law.
+You may not use our website, products, or services unlawfully, abusively, unsafely, or to bypass safeguards or interfere with others' systems. Transactions, shipments, software/technology transfers, and remote services must comply with applicable sanctions and export restrictions, including restricted parties, ownership, destinations, and end uses. We screen international engagements before acceptance and fulfillment and may request necessary information or authorization. Concealing recipients or diverting goods is prohibited. We retain our own compliance duties; legally blocked funds follow applicable blocking/reporting rules.
 
 You are responsible for how you install, configure, operate, and use the products.
 
@@ -151,29 +137,35 @@ This does not void an otherwise valid Limited Hardware Warranty or remove refund
 
 You are responsible for using products safely and legally, following instructions and warnings, getting any needed permissions, and meeting all applicable laws and rules. We do not provide legal, medical, veterinary, safety, or compliance advice.
 
+### Independent Business and Third-Party Affiliation
+
+NamelessNanashi is independent. References to OpenShock, manufacturers, platforms, or other projects do not imply official-store status, partnership, sponsorship, or endorsement unless expressly identified. Their names/trademarks remain theirs. We remain responsible for our products, services, and promises.
+
 ## 10. Ownership and Licenses
 
-We and our licensors retain ownership of our respective website content, designs, documentation, firmware, code, branding, photographs, and other materials, except for ownership expressly transferred in a written agreement. You retain ownership of your materials. Unless a separate license or written agreement applies, you receive a non-exclusive license to use purchased deliverables for the agreed lawful purpose.
+You own your supplied materials. Buying hardware transfers the physical item, not its design or firmware rights.
 
-You may not remove notices or copy, sell, redistribute, or sublicense our materials except as allowed in writing or by law.
+**We retain rights in commissioned software, firmware, CAD, schematics, and PCB designs unless the accepted quote transfers ownership.** Unless the accepted quote or another written agreement we both accept sets different license terms, full payment grants a perpetual, worldwide, non-exclusive, royalty-free license to use, copy, modify, maintain, and have contractors maintain delivered work for the agreed lawful purpose, including making hardware for that purpose. Commercial deployment, distribution, sublicensing, or manufacture for resale must be within the agreed scope or applicable license. Under this default license, ending support or our business does not revoke the paid-up license.
 
-Open-source and other third-party components remain subject to their own licenses. Those licenses control for the components they cover, including any rights to copy, modify, redistribute, or obtain source code. These Terms do not restrict those rights or claim ownership of third-party projects.
+The scope identifies included source/editable/manufacturing files. An assignment specifies rights, deliverables, timing, and retained rights. Pre-existing tools, libraries, know-how, and third-party materials remain with their owners; included background materials receive the license needed for the deliverable. Our ownership does not permit disclosure or reuse of your confidential details.
+
+Our other content and branding remain ours or our licensors'. Keep required notices and do not imply endorsement. **Open-source and third-party licenses control their components**, including copying, modification, redistribution, and source-code rights; these Terms do not restrict them.
 
 ## 11. Materials You Send Us
 
 Please only send files, code, schematics, artwork, or other materials that you own or have permission to use for the project. By sending them, you confirm that they do not violate someone else's rights or contain malware, illegal content, or harmful instructions.
 
-You give us a non-exclusive license to use and reproduce those materials, and to make agreed modifications, only as needed to fulfill the engagement. Necessary contractors may use them for that purpose. This permission does not authorize public release, resale, or portfolio use without your separate permission. Personal information in those materials is handled under the Privacy Policy.
+You give us a non-exclusive license to use and reproduce those materials, and to make agreed modifications, only as needed to fulfill the engagement. Necessary contractors may use them for that purpose. This permission does not authorize public release, resale, or portfolio use without your separate permission. We keep nonpublic project materials confidential, restrict access to people bound by confidentiality who need them, and apply the continuing confidentiality protections and limited exceptions in Section 7 of the [Privacy Policy](PRIVACY_POLICY.md#7-security-and-confidentiality), including to materials without personal information. Retention and deletion follow that policy. A stricter confidentiality agreement we both accept takes priority.
 
 ## 12. Warranties
 
-Standard hardware, as defined in Section 2, has the **Limited Hardware Warranty** in Section 5 of the [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md#5-defective-damaged-or-incorrect-items). The default coverage period is **14 calendar days after delivery**, unless a different period is stated in writing for your order before purchase. Report the fault within that period; a timely claim does not expire while we assess or resolve it. The warranty covers faults caused by our assembly, workmanship, configuration, or another error on our part. Replacements may be new or tested refurbished devices that meet the agreed specifications.
+Standard hardware, as defined in Section 2, has the **Limited Hardware Warranty** in Section 5 of the [Refund and Return Policy](REFUND_AND_RETURN_POLICY.md#5-defective-damaged-or-incorrect-items). The default coverage period is **30 calendar days after delivery**, or a longer period stated in writing for your order before purchase. Report the fault within that period; a timely claim does not expire while we assess or resolve it. The warranty covers defects in supplied components and materials under normal intended use, as well as faults caused by our assembly, workmanship, configuration, or another error on our part; coverage does not depend on proving we manufactured the defective component. Replacements may be new or tested refurbished devices that meet the agreed specifications.
 
-A replacement device receives coverage for the longer of (a) the remaining Limited Hardware Warranty period on the original device or (b) 14 calendar days after delivery of the replacement, unless a longer period is stated in writing or required by law. Replacing a device does not close a timely claim if the replacement fails to resolve the reported problem.
+A replacement device receives coverage for the longer of (a) the remaining Limited Hardware Warranty period on the original device or (b) 30 calendar days after delivery of the replacement, unless a longer period is stated in writing or required by law. Replacing a device does not close a timely claim if the replacement fails to resolve the reported problem.
 
-You pay required return and replacement shipping unless a separate written warranty or applicable law requires otherwise. Made-to-order and custom hardware are excluded unless expressly covered in writing.
+We cover reasonable necessary return and replacement shipping for confirmed covered defects and seller errors, as explained in the Refund and Return Policy. Made-to-order and custom hardware are excluded unless expressly covered in writing.
 
-**The "as is" disclaimer below does not apply to hardware covered by our written warranty. We do not disclaim or shorten implied warranties for that hardware.** The 14-day period limits our voluntary written coverage, not any longer rights provided by law.
+**The "as is" disclaimer below does not apply to hardware covered by our written warranty. We do not disclaim or shorten implied warranties for that hardware.** The 30-day period limits our voluntary written coverage, not any longer rights provided by law.
 
 For products or services without a written warranty, and only to the extent permitted by law, we disclaim implied warranties of merchantability, fitness for a particular purpose, and non-infringement and provide them **"as is" and "as available."** This does not override express commitments in the accepted order, product description, or these policies, or disclaim an implied warranty where a service contract or applicable law prohibits doing so.
 
@@ -185,7 +177,7 @@ To the maximum extent allowed by law, we are not liable for indirect, incidental
 
 **To the maximum extent permitted by law, our total liability for any claim related to a product, service, or these Terms will not exceed the greater of (a) the amount you paid us for the specific product or service giving rise to the claim or (b) the total amount you paid us during the 12 months before the event giving rise to the claim.**
 
-These limitations do not reduce refunds expressly owed under these policies or exclude liability for fraud, intentional misconduct, gross negligence, or any injury, loss, or other liability that applicable law does not allow us to limit.
+**None of the exclusions or monetary caps in these Terms apply to death or bodily injury caused by our negligence**, fraud, intentional misconduct, gross negligence, or any liability that applicable law does not allow us to limit. These limitations also do not reduce refunds expressly owed under these policies.
 
 They also do not reduce the exchange, repair, or refund remedies promised under our Limited Hardware Warranty. Some states do not allow the exclusion or limitation of incidental or consequential damages, so the above limitation or exclusion may not apply to you.
 
@@ -214,8 +206,6 @@ We may update these Terms and will identify the effective date of each version. 
 If a provision is unenforceable, the remaining provisions continue to apply to the extent permitted by law. A failure to enforce a provision on one occasion does not waive the right to enforce it later.
 
 ## 19. Contact
-
-Have a question about these Terms or a project? Please use email or Discord:
 
 Email: [Nanashi@NamelessNanashi.dev](mailto:Nanashi@NamelessNanashi.dev)\
 Discord: `NamelessNanashi` (account ID: `221701506561212416`)

@@ -1,83 +1,68 @@
 # NamelessNanashi Seller Policies
 
-Welcome! Here's a quick guide to buying from **NamelessNanashi**, how we handle your information, and what to do if you need help with an order.
+**NamelessNanashi** policies cover purchases, privacy, returns, and product testing. Customers must be **18 or older** and meet any higher local age-of-majority requirement.
 
-You must be **18 or older** to buy from us, and meet any higher age-of-majority requirement where you live. **Physical orders are US-only by default; international shipping is by written agreement only. Coding, consulting, and other remotely delivered services are available internationally**, where legally permitted.
-
-**Each order follows the policy versions in effect when you placed it, or the latest versions if you choose them for that order.** These TL;DRs are a starting point. The linked policies and any written agreement we both accept explain the full terms; your rights under applicable law still apply.
+**Each order follows the policies in effect when it was placed, unless you choose the latest versions in writing for that order.** These summaries do not replace the full policies, an accepted written agreement, or mandatory legal rights.
 
 ## Terms of Service - TL;DR
 
-- **Adults only:** No purchases or service engagements for anyone under 18.
-- **Where we sell:** Physical orders stay within the US. You can hire us for remote coding or consulting from outside the US, subject to legal restrictions.
-- **Standard hardware:** Hardware we regularly stock and do not make to order or customize. Made-to-order and custom hardware are identified before payment and have different return and warranty eligibility.
-- **Agree on the details first:** Check compatibility before ordering. Custom quotes define the deliverables, price, schedule, review process, and any included revisions or support. Coding and consulting are one-off unless we agree otherwise in writing; ongoing maintenance and updates are not included by default.
-- **Free lifetime support:** Every buyer gets free, best-effort support for anything bought from us, with no expiration date, for as long as we operate. It's subject to our availability and not guaranteed: we'll genuinely try to help with questions and troubleshooting when available, but can't guarantee availability, response times, or a fix. We may decline free support to anyone who is persistently uncooperative, ignores our guidance, behaves unacceptably toward us or others, or could harm our reputation through association (honest reviews never count). Declining support alone doesn't affect warranty claims, refunds, or legal rights. New work, repairs, and replacements aren't included, and support is not a warranty.
-- **Customer-caused delays:** If we're waiting on your files, access, decisions, or payment, we may pause work and revise the schedule. We are not responsible for delay penalties or discounts attributable to you, to the extent permitted by law. We'll communicate the revised schedule; legally required rights still apply.
-- **We can cancel any order:** We may refuse or cancel any order for any reason or no reason, even after accepting it, subject to law. If we cancel before an item ships, you get a full refund, including shipping.
-- **Promotion codes:** Optional, issued by us, and have no cash value. Codes may expire or have usage limits; per-person limits apply per individual and household or shipping address. Getting around a limit, such as with multiple emails, guessing, or sharing a personal code, may lead us to cancel and refund the order.
-- **Written approval:** An explicit email from `Nanashi@NamelessNanashi.dev`, a message from our Discord account `NamelessNanashi` (account ID: `221701506561212416`), or an agreement we sign must identify the order or project and what is approved. Device-specific approvals also identify the device. Silence and automated receipts are not approval.
-- **Use products responsibly:** Follow instructions and safety features. Using a product on another person requires their informed, ongoing consent.
-- **Treat people with respect:** Harassment, abuse, threats, discrimination, and illegal content are not permitted in any context. We may block or restrict anyone who engages in such conduct at any time.
-- **Your work stays yours:** You keep ownership of materials you send us. Our work and third-party components follow the agreed terms and their licenses, including open-source licenses.
-- **Know the limits:** The full terms explain warranties, limits on liability, and how disputes are handled. They do not take away rights the law protects.
+- **Where we sell:** Physical orders are US-only unless international shipping is accepted in writing. Remote services are available internationally where lawful.
+- **Agree on the work:** Custom quotes define deliverables, price, schedule, files, and included revisions/support. Coding and consulting are one-off unless agreed otherwise.
+- **Free lifetime support:** Best-effort help is free for as long as we operate, subject to availability, with no guaranteed response time or fix. We may decline, limit, or end free support at our discretion. Honest reviews never count against you. Support decisions do not remove warranty, refund, or legal rights; new work and repairs are separate.
+- **Order cancellation:** We may refuse, limit, or cancel any order, including accepted orders, for any reason or no reason, subject to law. Canceled unshipped items receive a full refund including their shipping.
+- **Promotion codes:** We may suspend, cancel, revoke, or change codes, including issued codes, if we suspect a problem or otherwise at our discretion. Codes have no cash value. We may honor an affected paid order or cancel/refund it; higher charges require agreement. Per-person limits apply per individual and household. The same shipping address is treated as one household unless you explicitly explain why separate treatment is appropriate; we review explanations individually.
+- **Approval:** Written approval must come from our listed email, Discord account ID, or signed agreement and identify the order/project and approval. Device approvals identify the device. Silence and automated receipts are not approval.
+- **Ownership:** Your materials remain yours and nonpublic project materials are confidential. We retain commissioned software/design rights unless the quote transfers them. Full payment grants a lasting license for the agreed purpose unless the accepted quote or another agreed written contract sets different license terms. Source files and commercial distribution/manufacturing rights follow the scope and applicable open-source licenses.
+- **Delivery and delays:** Once the carrier accepts the parcel, it is responsible for loss or damage it causes under its shipping/claim terms. You report it and provide documentation; we file the claim and handle the outcome. Seller errors and mandatory delivery rights remain our responsibility. Customer-caused delays can change schedules. Events beyond reasonable control may delay performance, with notice, mitigation, cancellation options, and refund rights.
+- **Responsible use:** Follow safety instructions and obtain ongoing consent before using a product on another person. Harassment, threats, discrimination, and illegal content are prohibited. Sanctions/export restrictions apply to goods and remote services.
+- **Independent business:** References to compatible products or projects do not imply their endorsement. No mandatory arbitration applies.
 
 [Read the Terms of Service](TERMS_OF_SERVICE.md)
 
 ## Privacy Policy - TL;DR
 
-- **Your data is never for sale:** We never sell user data for any reason, including in a sale of the business.
-- **No advertising or marketing:** No marketing emails, ad targeting, or sharing your data for marketing. We may still contact you about your order, support request, or product safety.
-- **Where records live:** Stripe, Discord, email, and our US-based order server. Stripe handles card details; our server stores none.
-- **Store and shipping:** We use functional checkout storage, Cloudflare security and analytics, and Pirate Ship for postage. Sharing is limited to order, support, business, security, and legal needs.
-- **Promotion codes:** For per-person codes, we collect your email on our site before checkout and keep keyed hashes of your email and shipping address to enforce limits. The hashes are never shared.
-- **Retention:** Communications and submitted materials are kept indefinitely, subject to law and provider controls. Business records are kept as long as reasonably needed.
-- **Your choices:** Email or Discord us for access, corrections, or deletion. Legal, business, provider, and technical limits may prevent full deletion.
+- **No data sales or marketing:** We never sell customer data, advertise, or send marketing emails.
+- **Where data goes:** Stripe handles payments; Discord, email providers, our US server, Cloudflare, and shipping providers handle relevant information. Resend sends service emails when configured.
+- **Discord notifications contain customer details:** Private owner messages include contact/shipping information, packing items, totals, fraud checks, and submitted request details.
+- **Retention:** We keep information and materials you send indefinitely unless you request deletion, subject to law and provider controls. Project completion or checkout expiry does not automatically delete them.
+- **Checkout and security:** We use functional storage and keyed hashes for promotion limits, network protection, and ban matching. These hashes are pseudonymized personal information, not anonymous data. Private order-status links must be kept private.
+- **Your requests:** Contact us for access, correction, deletion, or other applicable rights. We acknowledge within 5 business days and respond within 30 calendar days or one calendar month, whichever is sooner, subject to lawful extensions and shorter legal deadlines.
+- **Confidentiality and security:** Nonpublic project materials are protected. We provide legally required breach notices. Report security concerns by email.
+- **International customers:** The full policy explains applicable GDPR/UK GDPR rights and transfer safeguards.
 
 [Read the Privacy Policy](PRIVACY_POLICY.md)
 
 ## Refund and Return Policy - TL;DR
 
-**Return requests and hardware warranty coverage both have a default period of 14 calendar days after delivery.** Their eligibility rules differ, and longer legal rights still apply.
+**Change-of-mind returns: 14 calendar days after delivery. Limited Hardware Warranty: 30 calendar days after delivery.** The rules differ; longer legal rights still apply.
 
-Deadlines end at **11:59 p.m. America/Chicago time**. The day after delivery is day 1, and calendar days include weekends and holidays. Business days exclude weekends and observed US federal holidays. A request successfully sent on time counts even if we reply later; legally required rules take priority.
+- **Standard hardware returns:** Ask before mailing. Unused, complete, resellable standard hardware may qualify; approval is discretionary. Made-to-order/custom hardware, delivered digital work, and completed services generally cannot be returned for a change of mind.
+- **Restocking:** Up to 20% of the item price at our discretion, assessed after inspection based on the condition and work needed to restock the item. Final deductions are explained with your refund. Costs cannot be double-counted. Change-of-mind shipping is normally yours.
+- **Covered defects:** Standard hardware coverage includes faulty components/materials, assembly, workmanship, and configuration. Report within 30 days or a longer promised period. We cover necessary shipping. Replacements may be new or tested refurbished and receive the remaining original coverage or 30 days, whichever is longer. Custom/international eligibility differs in the full policy.
+- **Shipping damage:** Tell us promptly and within 14 days after delivery, provide supporting documentation, and keep the item/packaging safely. Voluntary replacements or refunds depend on USPS claim approval and payment received. A no-cost replacement is available where proceeds cover it and necessary shipping; other voluntary remedies are limited to those proceeds. Seller-caused damage and mandatory legal rights remain covered.
+- **Our errors:** We cover necessary corrective shipping. A refund for seller error or a covered defect includes attributable original shipping. Carrier-caused loss/damage follows the claim-funded process.
+- **Project cancellation:** You pay for completed work and agreed unrecoverable costs; any remaining balance owed is refunded.
+- **Refund targets:** We aim for 10 business days after receiving a return or service-cancellation request, 10 business days after entitlement is established for other no-return refunds, and 7 calendar days after cancellation for unshipped goods. These are estimates; legally required deadlines take priority and bank posting may take longer.
+- **Optional destruction exchange:** Only with our device-specific written approval and safe instructions, for exchanges rather than refunds. A suitable replacement is reserved first. Hazardous devices and methods are excluded; you can choose a normal return instead.
+- **Codes:** Refunds cannot exceed the amount paid, and do not restore a used code.
 
-- **Changed your mind about standard hardware?** Ask within **14 calendar days of delivery**. The item must be unused, complete, and resellable. Approval is not guaranteed.
-- **Possible return costs:** An approved change-of-mind return may have a restocking fee of **up to 20%**, shipping costs, and other permitted deductions. We'll explain these before you send it back.
-- **Shipping is non-refundable:** You pay original, return, and replacement shipping, including when a device's fault is ours. We do not refund or reimburse those costs unless we cancel before shipping or a written warranty or applicable law requires it.
-- **Made-to-order items, custom work, and services:** Made-to-order or custom hardware, delivered digital work, and completed services generally cannot be returned just because you changed your mind. If you cancel a project, we'll account for completed work and agreed costs that cannot be recovered, then refund any balance owed to you.
-- **Something arrived wrong or damaged?** Contact us as soon as you can and report covered faults within the **14-calendar-day warranty period after delivery**, unless your order specifies a different period before purchase. Any longer warranty or legal rights still apply.
-- **Limited hardware warranty:** Report faults caused by us within **14 calendar days after delivery**, unless your order specifies a different period before purchase. A timely claim stays open while we resolve it. The replacement device receives coverage for the longer of (a) the remaining Limited Hardware Warranty period on the original device or (b) 14 calendar days after delivery of the replacement, unless a longer period is stated in writing or required by law. The replacement may be **new or tested refurbished**; we'll disclose its condition before arranging the exchange. You pay required shipping unless another warranty or law requires otherwise. Opened or used standard devices qualify; made-to-order and custom hardware are excluded unless expressly included in writing. If a suitable replacement is unavailable, we'll offer an agreed repair or a refund. Harassment, abuse, threats, discrimination, or illegal content are not permitted in any context. We may block or restrict anyone who engages in such conduct at any time, but this does not void warranty coverage or legally required remedies. If communication access is restricted due to misconduct, you may submit claims by postal mail. Longer legal rights still apply.
-- **If inspection finds no covered fault:** We'll explain the findings and discuss returning your device or an optional paid repair. Inspection fees or paid repairs need your written agreement on scope and price beforehand. Confirmed covered faults have no inspection fee.
-- **Promotion codes:** Codes have no cash value. Refunds never exceed what you actually paid, a free order has nothing to refund, and refunds don't restore a used code.
-- **Refund timing:** We aim to process approved voluntary-return refunds within **10 business days of receiving the item**, and service-cancellation refunds within **10 business days of confirming cancellation**. Shorter legal deadlines take priority; bank processing may take longer.
-- **An optional way to save exchange shipping:** You may ask for video-confirmed destruction, or we may offer it. Approval is entirely our choice. **It is for exchanges only, not refunds. Do not destroy anything without our explicit written approval and instructions for your device.** We'll reserve a replacement and confirm its model, new or refurbished condition, shipping cost, and expected dispatch date first. You may always choose the normal return process instead. If approved, follow our method safely and submit the required video. Replacement shipping remains your responsibility unless another warranty or law requires otherwise; made-to-order and custom-hardware exclusions still apply.
-- **International orders:** Accepted international physical orders are not eligible for change-of-mind returns or the no-charge replacement exchange, because international shipping costs are too high. Remedies required by law still apply.
-- **Ask before mailing a return:** We'll provide approval and the correct address. International service customers keep any cancellation or refund rights that applicable local law requires.
+Deadlines use **America/Chicago time**, ending at **11:59 p.m.** The next day is day 1. Calendar days include weekends/holidays; business days exclude weekends and observed US federal holidays. Timely messages count when successfully sent.
 
 [Read the Refund and Return Policy](REFUND_AND_RETURN_POLICY.md)
 
-## Quality Control and Testing Policy - TL;DR
+## Quality Control - TL;DR
 
-- **Hubs are tested before they ship:** Each board is erased, flashed, checksum-verified, and boot tested, then its Wi-Fi and RF are tested with our open-source [OpenShock AutoFlasher](https://github.com/NanashiTheNameless/OpenShock-AutoFlasher).
-- **Ready for setup:** Hubs are factory reset after testing, so they arrive with no saved settings.
-- **Printed parts and packing:** Printed parts are inspected for defects and fit, and every order is checked against what was ordered before it is packed.
-- **QC Passed sticker:** Every unit that passes quality control is marked with a holographic QC Passed sticker.
-- **Testing is not a warranty:** It confirms an item worked when it left us. Problems after delivery are covered by the Refund and Return Policy and applicable law.
+Hubs are erased, flashed with checksum-verified firmware, checked for their Wi-Fi access point and Beep/Vibrate/Stop RF reception, then factory-reset. Printed parts are inspected and orders checked before packing. Passing units receive a QC sticker. Warranty and shipping claims follow the Refund and Return Policy.
 
 [Read the Quality Control and Testing Policy](QUALITY_CONTROL_POLICY.md)
 
-## Need a Hand?
-
-Email us or message us on Discord with your question or order details, and we'll help you work out the next step. Best-effort support is free for every buyer, with no expiration date, subject to our availability.
+## Contact
 
 Email: [Nanashi@NamelessNanashi.dev](mailto:Nanashi@NamelessNanashi.dev)\
 Discord: `NamelessNanashi` (account ID: `221701506561212416`)
 
-**We do not accept routine customer communication by postal mail.** The address below is for legal correspondence. This does not restrict legally required notices or communication methods.
+Use email or Discord for routine help and return authorization. The legal address is not automatically a return address. Legally required notices and necessary requests after a communication restriction may be sent by post:
 
 **NamelessNanashi**\
 PO Box 163\
 Elm Grove WI 53122-0163
-
-For a return, contact us by email or Discord for authorization and the correct destination before shipping a product. The legal correspondence address is not automatically a return address.
