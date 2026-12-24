@@ -1,6 +1,6 @@
 # Refund and Return Policy
 
-**Effective date:** November 28, 2026
+**Effective date:** December 24, 2026
 
 This policy explains returns, exchanges for faulty devices, cancellations, and refunds for purchases from **NamelessNanashi**. Physical orders ship only within the United States unless we accept an international shipping request in writing, and international voluntary returns and warranty eligibility are explained in Section 1; coding, consulting, and other remotely delivered services are available internationally, where legally permitted. Purchases and service engagements are limited to customers who are at least 18 and meet the age requirement in our [Terms of Service](TERMS_OF_SERVICE.md).
 
@@ -40,6 +40,8 @@ Unless we agree otherwise in writing, these purchases cannot be returned just be
 - Completed consulting, coding, debugging, integration, repair, or other labor.
 - Opened, installed, used, or customer-damaged items, and items clearly designated clearance or final sale before purchase.
 
+Listed Project confirmation fees are also not refunded for a change of mind, as explained in [Section 4](#listed-project-confirmation-fees).
+
 These limits do not remove a remedy we owe for a defect, incorrect work, an unfulfilled order, a written warranty, or applicable law. If you've already sent an item without approval, please contact us so we can work out the next step; sending it does not automatically qualify it for a refund.
 
 ## 4. Cancellations, Services, and Custom Work
@@ -55,6 +57,27 @@ International services/digital work may have local cooling-off rights and requir
 **We may cancel any order for any reason or no reason**, subject to law, under the [Terms](TERMS_OF_SERVICE.md#4-orders-pricing-and-acceptance). Canceled unfulfilled items/services are refunded with applicable taxes and no processing/restocking deduction. Canceled unshipped items include their shipping charges. Legally required delay notices, cancellation options, larger refunds, and shorter deadlines still apply.
 
 We may revoke codes for suspected problems or at our discretion under the [promotion rules](TERMS_OF_SERVICE.md#promotion-codes), and may honor or cancel/refund affected orders. Codes have no cash value. Refunds cannot exceed what you paid, and do not restore used codes.
+
+### Listed Project Confirmation Fees
+
+A **Listed Project** is a project we are planning or building and show on our store's Projects page, as defined in the [Terms](TERMS_OF_SERVICE.md#listed-projects). The custom-work cancellation rules above do not apply to it. A preorder or expression of interest is an entry, not an order, and does not charge the project's price.
+
+A Listed Project may charge a confirmation fee to prevent spam. We show the amount before payment. It is not a deposit and is not credited toward the price.
+
+**The fee is not refunded if:**
+
+- You withdraw your entry or change your mind.
+- The project's price, features, or dates change.
+
+**The fee is refunded if:**
+
+- We cancel the project and your entry is still active at that time. If you withdrew earlier, the fee is not refunded.
+- We refuse or remove your entry.
+- You were charged twice or by mistake. Contact us as described in Section 12.
+
+Asking us to delete the contact details for an active entry withdraws it, because we could no longer contact you about the project. The fee is then not refunded, even if we cancel the project later.
+
+Refund timing is in Section 9. All of these rules are subject to applicable law, including any cancellation or refund rights you cannot give up.
 
 ## 5. Defective, Damaged, or Incorrect Items
 
@@ -110,7 +133,7 @@ Use suitable electronics recycling afterward. Unsafe items need agreed handling 
 
 An approved voluntary return of a non-defective item may carry a **restocking fee of up to 20% of the item price, excluding tax and shipping, at our discretion**. We assess the fee after receiving and inspecting the item, taking its condition and the work needed to restock it into account. We explain the final fee and other permitted deductions with your refund.
 
-No restocking or processing fee applies to seller error, covered defects, or our cancellation of unfulfilled orders. Shipping or loss-in-value deductions cannot duplicate costs already charged. All deductions remain subject to law.
+No restocking or processing fee applies to seller error, covered defects, our cancellation of unfulfilled orders, or refunds of Listed Project confirmation fees. Shipping or loss-in-value deductions cannot duplicate costs already charged. All deductions remain subject to law.
 
 ## 7. Return Shipping
 
@@ -132,7 +155,7 @@ For an approved change-of-mind return, original shipping is normally not refunde
 
 Approved refunds go to the original payment method where available. If that method cannot receive the refund, we will agree with you on another lawful method; we will not substitute store credit without your agreement.
 
-We aim to inspect returns and submit refunds owed within **10 business days after receiving the item**. For service cancellations, we aim to determine the balance and submit any refund within **10 business days after receiving the cancellation request**. Other no-return refunds have a target of **10 business days after entitlement is established**; canceled unshipped goods have a target of **7 calendar days after cancellation**. These are processing targets, not guaranteed deadlines. If processing takes longer, we explain the delay and provide an updated estimate.
+We aim to inspect returns and submit refunds owed within **10 business days after receiving the item**. For service cancellations, we aim to determine the balance and submit any refund within **10 business days after receiving the cancellation request**. Canceled unshipped goods have a target of **10 business days after cancellation**. Listed Project confirmation fees have a target of **10 business days after we cancel the project or refuse or remove the entry**. Other no-return refunds have a target of **10 business days after entitlement is established**. We submit refunds manually, so they may take slightly longer when demand is high. These are processing targets, not guaranteed deadlines. If processing takes longer, we explain the delay and provide an updated estimate.
 
 If the law requires a faster refund, that deadline takes priority. We won't delay a required refund for an unshipped order while waiting for a return or inspection. Your bank or payment provider may take extra time to show the funds. Please contact us if a refund hasn't arrived after the processing period we give you.
 
@@ -168,3 +191,5 @@ Elm Grove WI 53122-0163
 ## 13. Policy Changes
 
 Updates will identify a new effective date. **Each order is governed by the version in effect when you placed it, unless you choose to use the latest version instead.** To choose the latest version, tell us in writing by email or Discord and identify the order. The version in effect at that time then applies to that order as a whole, replacing the earlier version. We will not move an order to a later version without your choice or agreement, and updates do not otherwise remove existing rights.
+
+**A Listed Project entry, including its confirmation fee, is governed by the version you accepted when you entered.** A later purchase is a separate order and uses the version you accept at purchase.

@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective date:** November 28, 2026
+**Effective date:** December 24, 2026
 
 These Terms of Service ("Terms") govern purchases of hardware, software, custom work, and services from **NamelessNanashi** ("we," "us," "our") and use of our website. By placing an order or otherwise accepting these Terms, you agree to them.
 
@@ -50,7 +50,7 @@ For Discord messages, verify the account ID is **221701506561212416**. A matchin
 
 **We may refuse, cancel, or limit any order, in whole or in part, for any reason or no reason, including after we accept it**, subject to applicable law. Examples include suspected fraud, stock limits, pricing errors, or legal restrictions. If an accepted order requires a price increase or material change, we will ask you to agree before proceeding; you may decline and cancel the affected portion.
 
-If we cancel an unfulfilled item or service, we will refund the amount paid for that item or service, including applicable taxes, without a processing or restocking deduction. **If we cancel an item before it ships, the refund is a full refund, including its shipping charges.** Completed service work and shipping charges for items already shipped are handled under the Refund and Return Policy. We will provide any larger refund required by law.
+If we cancel an unfulfilled item or service, we will refund the amount paid for that item or service, including applicable taxes, without a processing or restocking deduction. **If we cancel an item before it ships, the refund is a full refund, including its shipping charges.** Completed service work and shipping charges for items already shipped are handled under the Refund and Return Policy. We will provide any larger refund required by law. Listed Project entries are not orders; if we cancel a Listed Project or remove an entry, any confirmation fee is refunded as explained under [Listed Projects](#listed-projects).
 
 ### Promotion Codes
 
@@ -65,6 +65,23 @@ Codes have no cash value, credit balance, or carry-over. They count as used when
 For per-person codes, we collect email before checkout and check prior/reserved uses. After payment, normalized address/name checks can hold the order for manual review under the household rule above. These checks do not remove our discretion to revoke codes or cancel orders.
 
 Do not evade limits through multiple emails, guessed codes, or sharing personal codes. Invalid attempts are rate-limited. We may hold, decline, or cancel an affected order and refund amounts owed, or honor the discount.
+
+### Listed Projects
+
+A **Listed Project** is a project we are planning or building and show on our store's Projects page. It is separate from custom work you hire us to do, and the custom-work and project-cancellation rules in these policies do not apply to it.
+
+For each Listed Project, we may accept preorders, expressions of interest, or neither. Either one is an **entry**:
+
+- **A preorder** reserves a place. It does not charge the project's price. If the project becomes available, we contact you, and you can buy it separately or decline.
+- **An expression of interest** tells us you are interested. It does not reserve a place.
+
+**An entry is not an order and does not guarantee that a project will be made or become available.** Prices, levels (versions with their own price), features, and dates are estimates and may change. Any later purchase is a separate order under the Terms in force at that time, including the shipping limits in Section 1.
+
+You must be at least 18 and meet the age requirements in Section 1 to enter. An entry requires your email address, Discord user ID, and Discord username, and some projects ask you to choose a level. Each person may have one entry per project, and entries are not transferable. We may refuse or remove an entry at our discretion, subject to law. You can withdraw your entry at any time through its private link. Keep that link private.
+
+**Confirmation fee:** A Listed Project may charge a fee to prevent spam. We show the amount before payment, and Stripe processes it. The fee is not a deposit and is not credited toward the price. It is not refunded if you withdraw or change your mind, or if the project's price, features, or dates change. It is refunded if we cancel the project while your entry is active, or if we refuse or remove your entry. Duplicate or mistaken charges are also refunded. The [Refund Policy](REFUND_AND_RETURN_POLICY.md#listed-project-confirmation-fees) has the full rules. All of this is subject to applicable law.
+
+Project update emails are optional and separate from entering, as explained in our [Privacy Policy](PRIVACY_POLICY.md#3-how-we-use-information).
 
 ### How We Count Deadlines
 
@@ -202,6 +219,8 @@ These Terms are governed by Wisconsin law, except where mandatory law provides o
 ## 18. Changes to These Terms
 
 We may update these Terms and will identify the effective date of each version. **Each order is governed by the version in effect when you placed it, unless you choose to use the latest version instead.** To choose the latest version, tell us in writing by email or Discord and identify the order. The version in effect at that time then applies to that order as a whole, replacing the earlier version. We will not move an order to a later version without your choice or agreement, and updates do not otherwise change completed purchases or existing disputes. We will provide notice and obtain acceptance of changes to ongoing services when required by law.
+
+**A Listed Project entry is governed by the version you accepted when you entered.** A later purchase is a separate order and uses the version you accept at purchase.
 
 If a provision is unenforceable, the remaining provisions continue to apply to the extent permitted by law. A failure to enforce a provision on one occasion does not waive the right to enforce it later.
 
